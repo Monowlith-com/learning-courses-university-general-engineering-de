@@ -2,9 +2,9 @@
 document_id: university_general_engineering_de:quellenverzeichnis
 series_id: university_general_engineering_de:_index
 series_part: 86
-document_version: "0.1.16"
+document_version: "0.1.17"
 created: '2026-11-23'
-updated: "2026-11-29"
+updated: "2026-12-01"
 title: Quellenverzeichnis – Allgemeine Ingenieurwissenschaften
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -63,7 +63,7 @@ license: CC BY-NC-SA 4.0 International
 - [ASQ – FMEA (Failure Mode and Effects Analysis): A Practical Guide for Quality Engineer](https://careers.asq.org/career-resources/on-the-job-3/fmea-failure-mode-and-effects-analysis-for-quality-engineer-2026-107) · Abschnitt The shift from RPN to Action Priority; Produkt S·O·D und Grenzen · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24
   - Bezug: [M7-L2](30-M07-L02.md).
 
-- [NIST/SEMATECH – e-Handbook of Statistical Methods, §4.4.4 How can I tell if a model fits my data?](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm) · Abschnitt Residuals; Differenz zwischen Beobachtung und Modellvorhersage · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24
+- [NIST/SEMATECH – e-Handbook of Statistical Methods, §4.4.4 How can I tell if a model fits my data?](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm) · Abschnitt Residuals; Differenz zwischen Beobachtung und Modellvorhersage · Zuletzt abgerufen: 2026-12-01 · Inhaltlich geprüft: 2026-11-24
   - Bezug: [M1-L3](30-M01-L03.md), [M8-L5](30-M08-L05.md).
 
 - [OpenStax – University Physics Volume 2, §9.5 Electrical Energy and Power](https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power) · Abschnitt Power in Electric Circuits; elektrische Leistung und Widerstandsverluste · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24
@@ -153,16 +153,16 @@ license: CC BY-NC-SA 4.0 International
 - [MIT OpenCourseWare – D-Lab: Energy](https://ocw.mit.edu/courses/ec-711-d-lab-energy-spring-2011/) · Bachelor-Wahlfach: nachhaltige Energiesysteme und Projektentwurf; eigene Wärmebilanz · Zuletzt abgerufen: 2026-11-29
   - Bezug: [M13-L5](30-M13-L05.md).
 
-- [MIT OpenCourseWare – Project Evaluation](https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/) · Kursbeschreibung: Ingenieurökonomie und Investitionsvergleich; eigene Modellfälle · Webnachweis gesichtet: 2026-11-29
+- [MIT OpenCourseWare – Project Evaluation](https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/) · Kursbeschreibung: Ingenieurökonomie und Investitionsvergleich; eigene Modellfälle · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M14-L1](30-M14-L01.md), [M14-L2](30-M14-L02.md).
 
-- [MIT OpenCourseWare – Design Packet Phase 1: Information](https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/info/) · Entwurfsanforderungen und Messgrößen; eigene Prüfmatrix · Webnachweis gesichtet: 2026-11-29
+- [MIT OpenCourseWare – Design Packet Phase 1: Information](https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/info/) · Entwurfsanforderungen und Messgrößen; eigene Prüfmatrix · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M14-L3](30-M14-L03.md).
 
-- [MIT OpenCourseWare – Introduction to Manufacturing Systems, Syllabus](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/pages/syllabus/) · Kapazitäten und Engpassanalyse; eigenes Prozessmodell · Webnachweis gesichtet: 2026-11-29
+- [MIT OpenCourseWare – Introduction to Manufacturing Systems, Syllabus](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/pages/syllabus/) · Kapazitäten und Engpassanalyse; eigenes Prozessmodell · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M14-L4](30-M14-L04.md).
 
-- [NIST – What is Process Capability?](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) · Prozessfähigkeitskennzahlen und Normalverteilungsannahme; eigenes Rechenbeispiel · Webnachweis gesichtet: 2026-11-29
+- [NIST – What is Process Capability?](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) · Prozessfähigkeitskennzahlen und Normalverteilungsannahme; eigenes Rechenbeispiel · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M14-L5](30-M14-L05.md).
 
 - [MIT OpenCourseWare – Introduction to Numerical Analysis for Engineering: Syllabus](https://ocw.mit.edu/courses/2-993j-introduction-to-numerical-analysis-for-engineering-13-002j-spring-2005/pages/syllabus/) · Objectives 1–2: Stabilität und Konvergenz; eigenes Euler-Beispiel · Zuletzt abgerufen: 2026-11-29
@@ -231,13 +231,13 @@ license: CC BY-NC-SA 4.0 International
 - [NIST – Sustainable Manufacturing Program](https://www.nist.gov/programs-projects/sustainable-manufacturing-program) · Summary/Description; Messgrößen für Energie- und Materialeffizienz · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
   - Bezug: [Einführung](10-Introduction.md).
 
-- [MIT OpenCourseWare – Engineering Ethics: Syllabus](https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/syllabus/) · Course Description, Parts 1–2: Fallanalyse und begründete Handlungsoptionen; eigener Fall · Web-Nachweis eingesehen: 2026-11-29
+- [MIT OpenCourseWare – Engineering Ethics: Syllabus](https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/syllabus/) · Course Description, Parts 1–2: Fallanalyse und begründete Handlungsoptionen; eigener Fall · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M07-L02](30-M07-L02.md), [M19-L05](30-M19-L05.md).
 
-- [MIT OpenCourseWare – Mathematical Methods for Engineers II: The Heat Equation and Convection-Diffusion](https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/resources/am54/) · Ressourcenbeschreibung: explizite/implizite Differenzen und Konvektions-Diffusion; eigene Herleitung und Rechnung · Web-Nachweis eingesehen: 2026-11-29
+- [MIT OpenCourseWare – Mathematical Methods for Engineers II: The Heat Equation and Convection-Diffusion](https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/resources/am54/) · Ressourcenbeschreibung: explizite/implizite Differenzen und Konvektions-Diffusion; eigene Herleitung und Rechnung · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M10-L05](30-M10-L05.md), [M15-L01](30-M15-L01.md).
 
-- [MIT OpenCourseWare – Essential Numerical Methods: Course Notes](https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/lecture-notes/) · Kapitelübersicht 4–5: PDE-Klassifikation, Randbedingungen, Diffusion und Stabilität; eigene Rechnung · Web-Nachweis eingesehen: 2026-11-29
+- [MIT OpenCourseWare – Essential Numerical Methods: Course Notes](https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/lecture-notes/) · Kapitelübersicht 4–5: PDE-Klassifikation, Randbedingungen, Diffusion und Stabilität; eigene Rechnung · Zuletzt abgerufen: 2026-12-01
   - Bezug: [M15-L01](30-M15-L01.md).
 
 ## Quellenstatus {#S3}
